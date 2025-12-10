@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D3529E2C2EE95F38004DD62F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3529E252EE95F38004DD62F /* Assets.xcassets */; };
+		D3529E2E2EE95F38004DD62F /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E272EE95F38004DD62F /* Persistence.swift */; };
+		D3529E2F2EE95F38004DD62F /* Social_Media_App_Task.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D3529E282EE95F38004DD62F /* Social_Media_App_Task.xcdatamodeld */; };
+		D3529E302EE95F38004DD62F /* Social_Media_App_TaskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E292EE95F38004DD62F /* Social_Media_App_TaskApp.swift */; };
+		D3529E362EE960C9004DD62F /* CreatePostViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E352EE960C9004DD62F /* CreatePostViewModel.swift */; };
+		D3529E382EE960D7004DD62F /* FeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E372EE960D7004DD62F /* FeedViewModel.swift */; };
+		D3529E3A2EE960E4004DD62F /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E392EE960E4004DD62F /* LocationManager.swift */; };
+		D3529E3C2EE960F0004DD62F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E3B2EE960F0004DD62F /* RootView.swift */; };
+		D3529E3E2EE960FC004DD62F /* CreatePostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E3D2EE960FC004DD62F /* CreatePostView.swift */; };
+		D3529E402EE96108004DD62F /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E3F2EE96108004DD62F /* FeedView.swift */; };
+		D3529E422EE96112004DD62F /* PostRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E412EE96112004DD62F /* PostRowView.swift */; };
+		D3529E442EE9611B004DD62F /* CommentSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E432EE9611B004DD62F /* CommentSheetView.swift */; };
+		D3529E462EE96123004DD62F /* ImagePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E452EE96123004DD62F /* ImagePickerView.swift */; };
+		D3529E482EE96130004DD62F /* ShareSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E472EE96130004DD62F /* ShareSheetView.swift */; };
+		D3529E4A2EE96144004DD62F /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3529E492EE96144004DD62F /* Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D3529E122EE95F29004DD62F /* Social Media App Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Social Media App Task.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3529E252EE95F38004DD62F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D3529E272EE95F38004DD62F /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		D3529E292EE95F38004DD62F /* Social_Media_App_TaskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Social_Media_App_TaskApp.swift; sourceTree = "<group>"; };
+		D3529E2B2EE95F38004DD62F /* Social_Media_App_Task.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Social_Media_App_Task.xcdatamodel; sourceTree = "<group>"; };
+		D3529E352EE960C9004DD62F /* CreatePostViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatePostViewModel.swift; sourceTree = "<group>"; };
+		D3529E372EE960D7004DD62F /* FeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewModel.swift; sourceTree = "<group>"; };
+		D3529E392EE960E4004DD62F /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		D3529E3B2EE960F0004DD62F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D3529E3D2EE960FC004DD62F /* CreatePostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatePostView.swift; sourceTree = "<group>"; };
+		D3529E3F2EE96108004DD62F /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		D3529E412EE96112004DD62F /* PostRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostRowView.swift; sourceTree = "<group>"; };
+		D3529E432EE9611B004DD62F /* CommentSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentSheetView.swift; sourceTree = "<group>"; };
+		D3529E452EE96123004DD62F /* ImagePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerView.swift; sourceTree = "<group>"; };
+		D3529E472EE96130004DD62F /* ShareSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheetView.swift; sourceTree = "<group>"; };
+		D3529E492EE96144004DD62F /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3529E0F2EE95F29004DD62F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D3529E092EE95F29004DD62F = {
+			isa = PBXGroup;
+			children = (
+				D3529E2A2EE95F38004DD62F /* Social Media App Task */,
+				D3529E132EE95F29004DD62F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D3529E132EE95F29004DD62F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E122EE95F29004DD62F /* Social Media App Task.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D3529E2A2EE95F38004DD62F /* Social Media App Task */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E292EE95F38004DD62F /* Social_Media_App_TaskApp.swift */,
+				D3529E332EE9608D004DD62F /* Views */,
+				D3529E312EE9607F004DD62F /* Models */,
+				D3529E322EE96087004DD62F /* ViewModels */,
+				D3529E342EE960A1004DD62F /* Helpers */,
+			);
+			path = "Social Media App Task";
+			sourceTree = "<group>";
+		};
+		D3529E312EE9607F004DD62F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E282EE95F38004DD62F /* Social_Media_App_Task.xcdatamodeld */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D3529E322EE96087004DD62F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E352EE960C9004DD62F /* CreatePostViewModel.swift */,
+				D3529E372EE960D7004DD62F /* FeedViewModel.swift */,
+				D3529E392EE960E4004DD62F /* LocationManager.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D3529E332EE9608D004DD62F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E3B2EE960F0004DD62F /* RootView.swift */,
+				D3529E3D2EE960FC004DD62F /* CreatePostView.swift */,
+				D3529E3F2EE96108004DD62F /* FeedView.swift */,
+				D3529E412EE96112004DD62F /* PostRowView.swift */,
+				D3529E432EE9611B004DD62F /* CommentSheetView.swift */,
+				D3529E452EE96123004DD62F /* ImagePickerView.swift */,
+				D3529E472EE96130004DD62F /* ShareSheetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D3529E342EE960A1004DD62F /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				D3529E252EE95F38004DD62F /* Assets.xcassets */,
+				D3529E272EE95F38004DD62F /* Persistence.swift */,
+				D3529E492EE96144004DD62F /* Extensions.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D3529E112EE95F29004DD62F /* Social Media App Task */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3529E222EE95F2B004DD62F /* Build configuration list for PBXNativeTarget "Social Media App Task" */;
+			buildPhases = (
+				D3529E0E2EE95F29004DD62F /* Sources */,
+				D3529E0F2EE95F29004DD62F /* Frameworks */,
+				D3529E102EE95F29004DD62F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Social Media App Task";
+			packageProductDependencies = (
+			);
+			productName = "Social Media App Task";
+			productReference = D3529E122EE95F29004DD62F /* Social Media App Task.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3529E0A2EE95F29004DD62F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					D3529E112EE95F29004DD62F = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = D3529E0D2EE95F29004DD62F /* Build configuration list for PBXProject "Social Media App Task" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D3529E092EE95F29004DD62F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D3529E132EE95F29004DD62F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D3529E112EE95F29004DD62F /* Social Media App Task */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D3529E102EE95F29004DD62F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3529E2C2EE95F38004DD62F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D3529E0E2EE95F29004DD62F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3529E442EE9611B004DD62F /* CommentSheetView.swift in Sources */,
+				D3529E402EE96108004DD62F /* FeedView.swift in Sources */,
+				D3529E3C2EE960F0004DD62F /* RootView.swift in Sources */,
+				D3529E2E2EE95F38004DD62F /* Persistence.swift in Sources */,
+				D3529E382EE960D7004DD62F /* FeedViewModel.swift in Sources */,
+				D3529E482EE96130004DD62F /* ShareSheetView.swift in Sources */,
+				D3529E3A2EE960E4004DD62F /* LocationManager.swift in Sources */,
+				D3529E3E2EE960FC004DD62F /* CreatePostView.swift in Sources */,
+				D3529E422EE96112004DD62F /* PostRowView.swift in Sources */,
+				D3529E4A2EE96144004DD62F /* Extensions.swift in Sources */,
+				D3529E462EE96123004DD62F /* ImagePickerView.swift in Sources */,
+				D3529E362EE960C9004DD62F /* CreatePostViewModel.swift in Sources */,
+				D3529E2F2EE95F38004DD62F /* Social_Media_App_Task.xcdatamodeld in Sources */,
+				D3529E302EE95F38004DD62F /* Social_Media_App_TaskApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D3529E202EE95F2B004DD62F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D3529E212EE95F2B004DD62F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D3529E232EE95F2B004DD62F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs your location to attach it to your post.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bs.Social-Media-App-Task";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D3529E242EE95F2B004DD62F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs your location to attach it to your post.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bs.Social-Media-App-Task";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D3529E0D2EE95F29004DD62F /* Build configuration list for PBXProject "Social Media App Task" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3529E202EE95F2B004DD62F /* Debug */,
+				D3529E212EE95F2B004DD62F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3529E222EE95F2B004DD62F /* Build configuration list for PBXNativeTarget "Social Media App Task" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3529E232EE95F2B004DD62F /* Debug */,
+				D3529E242EE95F2B004DD62F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		D3529E282EE95F38004DD62F /* Social_Media_App_Task.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D3529E2B2EE95F38004DD62F /* Social_Media_App_Task.xcdatamodel */,
+			);
+			currentVersion = D3529E2B2EE95F38004DD62F /* Social_Media_App_Task.xcdatamodel */;
+			path = Social_Media_App_Task.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D3529E0A2EE95F29004DD62F /* Project object */;
+}
